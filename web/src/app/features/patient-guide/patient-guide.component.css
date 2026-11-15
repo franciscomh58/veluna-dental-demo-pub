@@ -1,0 +1,19 @@
+.guide-photo{margin:24px 0 0}
+.guide-photo img{display:block;width:100%;height:auto;border-radius:14px}
+.guide-photo figcaption{margin-top:8px;font-size:.75rem;line-height:1.5;opacity:.85}
+
+.guide-layout{grid-template-rows:auto 1fr;row-gap:0}
+.guide-intro{position:static}
+.guide-panel{grid-column:2;grid-row:1 / span 2}
+.guide-visual{grid-column:1;align-self:start}
+.guide-disclaimer{margin-top:24px;border-top:1px solid #49243e35;padding-top:16px}
+.guide-panel .guide-next{margin-top:28px;padding-top:16px;border-top:1px solid #49243e35}
+.guide-panel .button{max-width:100%;text-align:left}
+@media(max-width:700px){
+ .guide-panel,.guide-visual{grid-column:1;grid-row:auto}
+ .guide-layout{grid-template-rows:none;gap:20px}
+ .guide-intro h2{margin:12px 0;font-size:2.5rem}
+ .guide-intro p{margin:0}
+ .guide-panel h3{margin:15px 0 10px}
+ .guide-panel fieldset{margin-top:16px}
+}

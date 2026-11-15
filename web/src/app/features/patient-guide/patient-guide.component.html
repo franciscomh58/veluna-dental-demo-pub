@@ -1,0 +1,27 @@
+<div class="guide-layout">
+ <div class="guide-intro"><span class="eyebrow">TU PUNTO DE PARTIDA</span><h2>Tu sonrisa puede tener más de un camino.</h2><p>Encuentra temas para tu valoración y prepara un mensaje con tus preguntas. No necesitas elegir un tratamiento.</p></div>
+ <div class="guide-panel">
+ <div class="step-indicator">0{{step}} <span>/ 02 · {{step===1?'Tus intereses':'Temas para conversar'}}</span></div>
+ @if(step===1){
+ <h3 id="guide-title" tabindex="-1">¿Qué te gustaría cuidar o mejorar?</h3><p id="guide-help">Elige una o varias opciones. Si aún no sabes qué consultar, marca sólo esa opción.</p>
+ <fieldset aria-describedby="guide-help guide-error"><legend class="sr-only">Tus intereses</legend>
+ @for(i of interests;track i.id){<label class="choice" [class.chosen]="selected.includes(i.id)"><input type="checkbox" autocomplete="off" [checked]="selected.includes(i.id)" (change)="toggle(i.id)"><span>{{i.label}}</span></label>}
+ </fieldset>
+ <p class="guide-disclaimer">Esta herramienta es informativa. No diagnostica, no evalúa urgencias y no determina qué tratamiento necesitas.</p><p id="guide-error" role="alert" class="error">@if(error){Elige al menos un interés para continuar.}</p>
+ <button class="button primary" (click)="next()">Ver temas para mi valoración <img src="/icons/arrow-up-right.svg" alt="" aria-hidden="true"></button>
+ }@else{
+ <h3 id="guide-title" tabindex="-1">Temas para tu valoración.</h3>
+ <p class="guide-disclaimer">Esta herramienta es informativa. No diagnostica, no evalúa urgencias y no determina qué tratamiento necesitas.</p>
+ <p class="selection-summary">Seleccionaste: {{selectedLabels}}</p>
+ @if(result.reason==='discomfort'){<h4>El primer paso es entender lo que notas.</h4><p>Este orientador no puede identificar la causa de una molestia ni valorar su urgencia. Busca atención profesional para evaluarla. Si también marcaste objetivos estéticos, podrás conversarlos después de revisar tu salud bucal.</p>}
+ @if(result.reason==='unsure'){<h4>Puedes empezar con tus preguntas.</h4><p>No necesitas elegir un tratamiento ahora. Una valoración es el punto de partida para conocer tu salud dental y conversar sobre tus prioridades.</p>}
+ <div class="veluna-motion-stagger">@for(group of result.groups;track group.id){<div class="result-group"><h4>{{group.title}}</h4><p>{{group.text}}</p><ul>@for(id of group.services;track id){<li>{{serviceName(id)}}</li>}</ul></div>}</div>
+ <p>Estos temas no son una indicación de tratamiento ni incluyen todas las opciones posibles. Algunos son alternativas entre sí; otros podrían complementarse si una valoración lo justifica. No significa que necesites todos estos servicios.</p>
+ <p>Una valoración permite revisar tu salud bucal, escuchar tus objetivos y decidir qué conviene atender y en qué orden.</p>
+ <p class="guide-next">El siguiente paso abre un mensaje que podrás editar y copiar. No se guarda ni se envía, y no te compromete a un tratamiento.</p>
+ <button class="button primary" (click)="consultationRequested.emit(selected)">Preparar mensaje de consulta <img src="/icons/arrow-up-right.svg" alt="" aria-hidden="true"></button>
+ <div class="guide-actions"><button class="text-button" (click)="back()">Cambiar mis intereses</button><button class="text-button" (click)="reset()">Empezar de nuevo</button></div>
+ }
+ </div>
+ <div class="guide-visual"><figure class="guide-photo"><img src="/images/stock/caminos-para-tu-sonrisa-960.webp" srcset="/images/stock/caminos-para-tu-sonrisa-960.webp 960w, /images/stock/caminos-para-tu-sonrisa-1440.webp 1440w" sizes="(max-width: 700px) calc(100vw - 40px), 520px" width="1536" height="1024" loading="lazy" alt="Modelo dental y alineador transparente sobre una mesa"><figcaption>Objetos ilustrativos; no indican un tratamiento necesario.</figcaption></figure><img class="guide-logo" src="/brand/veluna-wordmark-light.svg" width="220" height="60" alt="" aria-hidden="true"></div>
+</div>

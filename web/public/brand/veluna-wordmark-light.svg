@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="120" viewBox="0 0 440 120" role="img" aria-labelledby="title desc">
+  <title id="title">Veluna Dental</title>
+  <desc id="desc">Luna abierta con una curva de sonrisa junto al nombre Veluna en lettering original.</desc>
+  <g fill="#FFF8F0">
+    <path d="M84 21C65 10 39 16 26 34C11 55 18 84 40 96C59 107 83 101 95 83C78 94 56 91 44 77C31 61 35 36 51 25C61 18 73 17 84 21Z"/>
+    <path d="M49 66C61 79 80 80 95 67C85 86 60 88 49 66Z" fill="#F78D7B"/>
+  </g>
+  <g fill="none" stroke="#FFF8F0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 43L143 82L162 43"/>
+    <path d="M207 74C201 83 188 86 178 79C165 69 168 49 180 44C193 38 207 47 207 61H172"/>
+    <path d="M226 25V73Q226 82 235 82"/>
+    <path d="M251 43V65Q251 82 266 82Q282 82 282 65V43M282 65V81"/>
+    <path d="M302 82V43M302 59Q302 42 318 42Q334 42 334 59V82"/>
+    <path d="M389 62C389 50 382 42 372 42C361 42 353 50 353 62C353 74 361 82 372 82C382 82 389 74 389 62ZM389 43V82"/>
+  </g>
+</svg>
+
