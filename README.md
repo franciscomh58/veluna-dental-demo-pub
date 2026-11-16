@@ -6,7 +6,7 @@ Proyecto ficticio de portafolio con diez servicios dentales, un orientador infor
 
 [Ver demo](https://demo-veluna.fmejiadev.com/) · [Caso de estudio (ES)](docs/portafolio/caso-de-estudio.md) · [Case study (EN)](docs/portafolio/case-study.en.md) · [Ficha para portafolio](docs/portafolio/tarjeta.md)
 
-![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](docs/portafolio/capturas/veluna-portada.png)
+![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](docs/portafolio/capturas/veluna-portada.webp)
 
 El [paquete de presentación](docs/portafolio/README.md) reúne el caso de estudio, una ficha del proyecto y cuatro capturas locales de la interfaz.
 

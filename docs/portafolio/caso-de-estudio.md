@@ -6,7 +6,7 @@ Veluna Dental es un proyecto ficticio de portafolio que reúne servicios dentale
 
 [Ver demo](https://demo-veluna.fmejiadev.com/)
 
-![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](capturas/veluna-portada.png)
+![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](capturas/veluna-portada.webp)
 
 ## El reto
 
@@ -24,7 +24,7 @@ Desde los servicios, productos o resultados del orientador, el visitante puede p
 
 La agenda añade un recorrido de dos pasos: elegir un horario e introducir datos ficticios, y revisar la solicitud antes de registrarla. La administración simulada permite confirmar, cancelar o ampliar la duración cuando hay disponibilidad. Ambas vistas comparten los datos locales del mismo navegador.
 
-![Resultado del orientador sobre el color de los dientes, con alternativas y preparación de una consulta.](capturas/veluna-orientador.png)
+![Resultado del orientador sobre el color de los dientes, con alternativas y preparación de una consulta.](capturas/veluna-orientador.webp)
 
 ## Decisiones de implementación
 
@@ -42,7 +42,7 @@ Las revisiones locales comprobaron recorridos de teclado y presentaciones móvil
 
 Estas comprobaciones describen comportamientos concretos de las versiones revisadas; no equivalen a una certificación de accesibilidad ni a mediciones de rendimiento con usuarios reales.
 
-![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.png)
+![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.webp)
 
 ## Resultado y límites
 
@@ -52,6 +52,6 @@ Veluna Dental es ficticia. Sus imágenes no representan pacientes, profesionales
 
 La versión local incorpora Angular 22, con compilación y pruebas comprobadas. Las capturas corresponden a la versión local revisada el 15 de noviembre de 2026: portada, resultado del orientador, formulario de agenda y una ficha de servicio en móvil. Esta revisión acotada no comprueba todo el recorrido administrativo ni que los últimos cambios estén publicados en la demo enlazada.
 
-![Agenda de demostración con horarios de ejemplo y formulario para datos ficticios.](capturas/veluna-agenda.png)
+![Agenda de demostración con horarios de ejemplo y formulario para datos ficticios.](capturas/veluna-agenda.webp)
 
 [Volver al proyecto](../../README.md)

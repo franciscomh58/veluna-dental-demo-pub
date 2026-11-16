@@ -1,6 +1,6 @@
 # Veluna Dental · Demo de consultorio dental
 
-![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](capturas/veluna-portada.png)
+![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](capturas/veluna-portada.webp)
 
 Experiencia web con diez servicios dentales, un orientador informativo, un borrador de consulta y una agenda con administración simulada. Diseño adaptable, identidad ciruela, coral y marfil, y recursos locales.
 

@@ -6,7 +6,7 @@ Veluna Dental is a fictional portfolio project that brings together dental servi
 
 [View demo](https://demo-veluna.fmejiadev.com/)
 
-![Veluna Dental landing page introducing its approach to care and access to the appointment calendar.](capturas/veluna-portada.png)
+![Veluna Dental landing page introducing its approach to care and access to the appointment calendar.](capturas/veluna-portada.webp)
 
 ## The challenge
 
@@ -24,7 +24,7 @@ From the services, products, or guide results, visitors can prepare a message th
 
 The appointment calendar adds a two-step flow: choose a time and enter fictional details, then review the request before recording it. The simulated administration view lets users confirm, cancel, or extend appointments when time is available. Both views share local data within the same browser.
 
-![Guide results about tooth color, showing options and an action to prepare for a consultation.](capturas/veluna-orientador.png)
+![Guide results about tooth color, showing options and an action to prepare for a consultation.](capturas/veluna-orientador.webp)
 
 ## Implementation decisions
 
@@ -42,7 +42,7 @@ Local reviews checked keyboard navigation and mobile and desktop layouts. During
 
 These checks describe specific behavior in the reviewed versions; they are not an accessibility certification or performance measurements with real users.
 
-![Dental assessment service card in a mobile viewport, with an explanation, a question, and access to the message draft.](capturas/veluna-servicio-movil.png)
+![Dental assessment service card in a mobile viewport, with an explanation, a question, and access to the message draft.](capturas/veluna-servicio-movil.webp)
 
 ## Outcome and limitations
 
@@ -52,6 +52,6 @@ Veluna Dental is fictional. Its images do not represent real patients, professio
 
 The local version uses Angular 22, with verified builds and tests. The screenshots show the local version reviewed on November 15, 2026: the landing page, guide results, appointment form, and a service card on mobile. This limited review does not verify the entire administration flow or confirm that the latest changes have been published to the linked demo.
 
-![Demo appointment calendar with example time slots and a form for fictional details.](capturas/veluna-agenda.png)
+![Demo appointment calendar with example time slots and a form for fictional details.](capturas/veluna-agenda.webp)
 
 [Back to the project](../../README.md)
