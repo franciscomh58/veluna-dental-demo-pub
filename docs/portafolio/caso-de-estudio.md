@@ -40,7 +40,7 @@ Las revisiones locales comprobaron recorridos de teclado y presentaciones móvil
 
 Estas comprobaciones describen comportamientos concretos de las versiones revisadas; no equivalen a una certificación de accesibilidad ni a mediciones de rendimiento con usuarios reales.
 
-![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.png)
+![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.webp)
 
 ## Resultado y límites
 
