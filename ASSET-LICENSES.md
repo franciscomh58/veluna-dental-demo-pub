@@ -36,7 +36,7 @@ Los SHA-256 identifican los archivos de esta entrega. Se incluyen recursos usado
 | [docs/portafolio/capturas/veluna-agenda.png](docs/portafolio/capturas/veluna-agenda.png) | 0988a8e8fb420e19c5f953af95cd544eb6e3f5d5d97d855f70a1633253b00948 |
 | [docs/portafolio/capturas/veluna-orientador.png](docs/portafolio/capturas/veluna-orientador.png) | 096a59d3ed8c1d967ef466195e744cd36c26bc7faec02e81ee89ff45f0b21e82 |
 | [docs/portafolio/capturas/veluna-portada.png](docs/portafolio/capturas/veluna-portada.png) | 5a2be3f8677fb5d09679771cb77565bf39348f9217220fa17e884891bccaf369 |
-| [docs/portafolio/capturas/veluna-servicio-movil.webp](docs/portafolio/capturas/veluna-servicio-movil.webp) | e5b93aa85334873f5bebe7a94989a401660547bdedf4cfa16b8e7d1cdc7c665f |
+| [docs/portafolio/capturas/veluna-servicio-movil.png](docs/portafolio/capturas/veluna-servicio-movil.png) | 518b822330bf094ee69bc27ab1519f8845c67ab98434ff864597e07e1f23a485 |
 | [web/public/apple-touch-icon.png](web/public/apple-touch-icon.png) | d1bfe3e2fde5214451c12a993fd849642bb85fc1b4d14731549f081ad7630273 |
 | [web/public/brand/arc.svg](web/public/brand/arc.svg) | 3646559152b2af34ba2e7aae4fa1db6273394ef7e66abced2f042e63c6e345ce |
 | [web/public/brand/veluna-symbol.svg](web/public/brand/veluna-symbol.svg) | 6d8412f79841d862f5854e26538153223c468fc46c1bef792931d1c0fb9fa4b4 |
@@ -93,3 +93,8 @@ Los SHA-256 identifican los archivos de esta entrega. Se incluyen recursos usado
 | [web/public/og/veluna-dental-demo.jpg](web/public/og/veluna-dental-demo.jpg) | ba9e50e729a67b9792b9c138fd1e2c4dbbe587195396512228993674e52bef56 |
 
 No se declara una licencia general de código ni una licencia pública adicional para los recursos originales. Las licencias tipográficas conservan sus propios términos.
+
+## Botón externo de apoyo
+
+El pie de página utiliza el botón de Buy Me a Coffee indicado por el responsable: https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png, con destino https://www.buymeacoffee.com/fmejiadev. Es un recurso de terceros cargado desde su CDN, no una imagen generada o redistribuida localmente. Su disponibilidad depende del proveedor externo; no se le asigna una licencia nueva.
+

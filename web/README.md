@@ -20,7 +20,7 @@ npm run build
 
 El build se genera en `dist/veluna-dental-demo/browser/`. Esa carpeta es la raíz del sitio estático. El alojamiento debe servir las páginas prerenderizadas al abrir o recargar `/agenda`, `/privacidad` y `/admin`. Para alojar en una subruta hay que adaptar tanto `base href` como las rutas absolutas de recursos. El origen público de los metadatos se define en `src/app/page-metadata.ts`.
 
-No se incluye configuración de despliegue ni conexión con servicios externos. Compilar localmente no publica el sitio.
+No se incluye configuración de despliegue. El botón de apoyo del pie de página carga una imagen desde el CDN de Buy Me a Coffee y enlaza al perfil externo. Compilar localmente no publica el sitio.
 
 ## Rutas y datos de demostración
 

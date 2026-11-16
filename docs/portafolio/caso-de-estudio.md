@@ -1,5 +1,7 @@
 # Veluna Dental · Una experiencia para conocer opciones y preparar una consulta
 
+Español · [English](case-study.en.md)
+
 Veluna Dental es un proyecto ficticio de portafolio que reúne servicios dentales, un orientador informativo y una agenda de demostración. Su propósito es acompañar a una persona desde una inquietud inicial hasta una consulta mejor preparada, sin presentar recomendaciones clínicas ni confundir una simulación con atención real.
 
 [Ver demo](https://demo-veluna.fmejiadev.com/)
@@ -40,7 +42,7 @@ Las revisiones locales comprobaron recorridos de teclado y presentaciones móvil
 
 Estas comprobaciones describen comportamientos concretos de las versiones revisadas; no equivalen a una certificación de accesibilidad ni a mediciones de rendimiento con usuarios reales.
 
-![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.webp)
+![Ficha de valoración dental en una ventana móvil, con explicación, pregunta y acceso al borrador.](capturas/veluna-servicio-movil.png)
 
 ## Resultado y límites
 
