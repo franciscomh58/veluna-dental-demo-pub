@@ -8,7 +8,7 @@ Proyecto ficticio de portafolio con diez servicios dentales, un orientador infor
 
 ![Portada de Veluna Dental con la propuesta de cuidado y acceso a la agenda.](docs/portafolio/capturas/veluna-portada.webp)
 
-El [paquete de presentación](docs/portafolio/README.md) reúne el caso de estudio, una ficha del proyecto y cuatro capturas locales de la interfaz.
+El [paquete de presentación](docs/portafolio/README.md) reúne el caso de estudio, una ficha del proyecto y tres capturas locales de la interfaz.
 
 ## La experiencia
 

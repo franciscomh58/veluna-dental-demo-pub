@@ -1,0 +1,24 @@
+{
+  "slug": "veluna",
+  "repo": "franciscomh58/veluna-dental-demo-pub",
+  "branch": "master",
+  "demo": "https://demo-veluna.fmejiadev.com/",
+  "title": "Veluna Dental",
+  "summary": {
+    "es": "Demo dental con servicios, orientador por intereses y agenda local de solicitudes ficticias",
+    "en": "A dental demo with services, an interest-based guide and a local calendar for fictional requests"
+  },
+  "tags": [
+    "Angular",
+    "TypeScript",
+    "CSS",
+    "Vitest"
+  ],
+  "type": "app",
+  "status": "terminado",
+  "color": [
+    "#FFF8F0",
+    "#F78D7B",
+    "#49243E"
+  ]
+}

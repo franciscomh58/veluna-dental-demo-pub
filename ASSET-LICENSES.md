@@ -25,7 +25,7 @@ Archivos oficiales de Google Fonts, sin modificaciones, distribuidos bajo SIL Op
 
 ## Capturas de portafolio
 
-Los cuatro PNG de `docs/portafolio/capturas/` son capturas de la aplicación local en Edge, tomadas el 15 de noviembre de 2026. No contienen datos introducidos de personas reales. Conservan la procedencia y las licencias de los recursos representados y no son nuevas imágenes generadas. Su contexto se describe en el [paquete de portafolio](docs/portafolio/README.md).
+Tres capturas WebP de 1600×1000, calidad 80, adaptadas mecánicamente de la revisión local en Edge del 15 de noviembre de 2026. Fondo marfil real del CSS, proporciones conservadas y contenido fuera de los 150 px inferiores reservados al pie. La ficha móvil deriva de un recorte de 318×719. No se reconstruyó la interfaz ni se generaron imágenes nuevas; no contienen datos de personas reales. Los originales de trabajo quedan fuera de este paquete. La adaptación no añade licencias ni implica una nueva revisión de hosting.
 
 ## Inventario de archivos
 
@@ -33,10 +33,9 @@ Los SHA-256 identifican los archivos de esta entrega. Se incluyen recursos usado
 
 | Archivo | SHA-256 |
 |---|---|
-| [docs/portafolio/capturas/veluna-agenda.webp](docs/portafolio/capturas/veluna-agenda.webp) | 82f1736e5b4710792ec503657bb489d9fa1bf2e4ca9a2bdda0e9dbacbd661fe0 |
-| [docs/portafolio/capturas/veluna-orientador.webp](docs/portafolio/capturas/veluna-orientador.webp) | b5098a412b7c68a9694f9db35e3d083166031dadbd397005a5128e24be8e3e85 |
-| [docs/portafolio/capturas/veluna-portada.webp](docs/portafolio/capturas/veluna-portada.webp) | 6137b0c421eb5ccf65f17379f29e1487461d0918ab2574daee80651813d2a7b7 |
-| [docs/portafolio/capturas/veluna-servicio-movil.webp](docs/portafolio/capturas/veluna-servicio-movil.webp) | e5b93aa85334873f5bebe7a94989a401660547bdedf4cfa16b8e7d1cdc7c665f |
+| [docs/portafolio/capturas/veluna-portada.webp](docs/portafolio/capturas/veluna-portada.webp) | 67284fe16478a65fcdff9c2e89ca39f35eed691f64afac122dca7542c573850c |
+| [docs/portafolio/capturas/veluna-orientador.webp](docs/portafolio/capturas/veluna-orientador.webp) | 926c7ce16672c0d1baedf410d8bdb5372d609bc34d45ebbaf6e5dba84604e8ca |
+| [docs/portafolio/capturas/veluna-servicio-movil.webp](docs/portafolio/capturas/veluna-servicio-movil.webp) | 3b00b5207d79d2c608f6b19da9a9741f8a42b1da06d328005d71f5b586c2553b |
 | [web/public/apple-touch-icon.png](web/public/apple-touch-icon.png) | d1bfe3e2fde5214451c12a993fd849642bb85fc1b4d14731549f081ad7630273 |
 | [web/public/brand/arc.svg](web/public/brand/arc.svg) | 3646559152b2af34ba2e7aae4fa1db6273394ef7e66abced2f042e63c6e345ce |
 | [web/public/brand/veluna-symbol.svg](web/public/brand/veluna-symbol.svg) | 6d8412f79841d862f5854e26538153223c468fc46c1bef792931d1c0fb9fa4b4 |

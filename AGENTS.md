@@ -7,3 +7,5 @@ Desde `web/`, comprobar los cambios con `npm test -- --watch=false` y `npm run b
 Mantener ficticios el consultorio, las personas y las solicitudes. No introducir datos personales, clínicos, secretos ni integraciones reales. El orientador es informativo y la administración no proporciona autenticación segura.
 
 Conservar las licencias de fuentes y la procedencia documentada en [ASSET-LICENSES.md](ASSET-LICENSES.md). No publicar ni configurar servicios externos sin un encargo expreso.
+
+Para el caso de estudio, aplicar la [guía del portafolio](docs/referencias/guia-caso-de-estudio.md), comprobar ambos idiomas, ficha.json y las capturas. No atribuir resultados sin evidencia.

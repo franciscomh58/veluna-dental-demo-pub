@@ -1,57 +1,59 @@
-# Veluna Dental · Exploring options and preparing for a consultation
+# Veluna Dental · From questions to a consultation
 
-[Español](caso-de-estudio.md) · English
+Veluna Dental is a fictional demo for people who want to explore dental care without knowing which treatment to look for. Visitors can browse services, prepare for a consultation, and simulate an appointment request. The work covered the user journey, interface, and demo rules.
 
-Veluna Dental is a fictional portfolio project that brings together dental services, an informational guide, and a demo appointment calendar. It aims to help visitors move from an initial concern to a better-prepared consultation, without offering clinical recommendations or presenting a simulation as real care.
+[View demo](https://demo-veluna.fmejiadev.com/) · [View code](https://github.com/franciscomh58/veluna-dental-demo-pub)
 
-[View demo](https://demo-veluna.fmejiadev.com/)
-
-![Veluna Dental landing page introducing its approach to care and access to the appointment calendar.](capturas/veluna-portada.webp)
+![Landing page with services and appointment access](capturas/veluna-portada.webp)
 
 ## The challenge
 
-Someone may want to take care of their smile without knowing which treatment to look for. A catalog organized solely around technical names assumes they already know the answer. The challenge was to present ten services in clear language and let visitors explore several options based on their interests.
+People who want to care for their smile may not know treatment names. They need to understand their options and prepare questions without mistaking general information for clinical advice.
 
-The experience also needed to show how someone could request an assessment and how appointments could be managed, while making it clear that the clinic is fictional. The journey had to work without external services, patient data, or real bookings.
+- Explain ten services without assuming prior knowledge.
+- Let visitors explore several interests at once.
+- Distinguish a fictional request from a real appointment.
+
+The demo needed to show both the visitor journey and an administration view, without patient data or real bookings.
 
 ## The solution
 
-The landing page introduces an approachable identity and leads to services grouped into care and health, aesthetics and alignment, and function and protection. Each service card combines an illustrative image, an explanation, and a question to bring to a consultation. Four product categories complement the everyday care content, without online sales.
+The journey connects services, an interest-based guide, and an editable message draft. The calendar lets visitors choose a time, review fictional details, and record a local request.
 
-The guide lets visitors select one or more interests and suggests topics to discuss during an assessment. If they report discomfort, it prioritizes professional evaluation; if they are unsure what to ask about, it offers a general starting point. It does not diagnose conditions or choose a treatment for them.
+![Guide with options to prepare for a consultation](capturas/veluna-orientador.webp)
 
-From the services, products, or guide results, visitors can prepare a message that retains the context of their selection. The draft can be edited and copied. The application neither saves nor sends it.
+The guide suggests topics for an assessment. If visitors report discomfort, it prioritizes professional evaluation; if they are unsure what to ask, it offers a general starting point. It does not diagnose conditions or choose a treatment.
 
-The appointment calendar adds a two-step flow: choose a time and enter fictional details, then review the request before recording it. The simulated administration view lets users confirm, cancel, or extend appointments when time is available. Both views share local data within the same browser.
-
-![Guide results about tooth color, showing options and an action to prepare for a consultation.](capturas/veluna-orientador.webp)
+Visitors can prepare and copy a contextual message from services, products, or guide results. The draft is neither saved nor sent. Simulated administration supports confirming, canceling, or extending appointments when time is available.
 
 ## Implementation decisions
 
-The project uses Angular, TypeScript, and CSS. Its four pages are generated as static HTML and load their code by route; Angular then enables interaction. Service and product content is kept separate from components, and the guide and availability rules have automated tests.
+I chose static pages with interaction enabled afterward to provide a readable starting point. A local calendar demonstrates the journey without infrastructure for real bookings.
 
-The appointment calendar uses local storage with record validation and read/write error handling. This makes it possible to demonstrate the journey without an API or database, with an explicit limitation: requests do not sync across devices, and simultaneous writes from multiple tabs are not transactional.
+- I separated content and rules to simplify changes without duplicating logic.
+- I split loading by route to reduce the initial code.
+- I validated local records and handled read and write errors.
+- I kept tests for guidance, availability, and storage rules.
 
-Illustrative images are served as WebP, branding and icons as SVG, and fonts from local files. Carousel images offer size variants so the browser can choose one for the screen. The plum, coral, and ivory palette connects the identity with an editorial presentation of the content.
+Requests are shared across tabs on the same origin, but not across devices. Simultaneous writes are not transactional. Stating this limitation avoids implying that the demo provides the guarantees of a production system.
 
 ## Experience and accessibility
 
-The interface includes labels associated with form fields, error messages, visible focus indicators, and focus changes between steps. Frequently asked questions use native disclosure elements. Motion respects the preference for reduced animation, and the carousel is controlled manually.
+I prioritized clear labels, visible focus, and focus changes between steps. The layout adapts to mobile screens and respects reduced motion preferences.
 
-Local reviews checked keyboard navigation and mobile and desktop layouts. During the carousel improvement, checks confirmed that its height stays stable when it activates and that all three scenes can be explored horizontally with the keyboard when JavaScript is disabled. A small layout shift remains when the controls appear.
+![Mobile service card with question and draft access](capturas/veluna-servicio-movil.webp)
 
-These checks describe specific behavior in the reviewed versions; they are not an accessibility certification or performance measurements with real users.
+Local reviews checked keyboard journeys and mobile and desktop layouts. The carousel is controlled manually, and its scenes remain accessible through keyboard navigation even without JavaScript.
 
-![Dental assessment service card in a mobile viewport, with an explanation, a question, and access to the message draft.](capturas/veluna-servicio-movil.webp)
+These checks apply to reviewed local versions; they are not an accessibility certification. A small layout shift remains when the carousel controls appear.
 
 ## Outcome and limitations
 
-The result is a navigable demo connecting exploration, preparation for a consultation, and management of fictional requests. It demonstrates both the visitor journey and an administration view without claiming clinical outcomes, conversion improvements, or business impact.
+The demo connects exploration, consultation preparation, and fictional request management. The reviewed version has four prerendered routes and eleven verified tests of its rules.
 
-Veluna Dental is fictional. Its images do not represent real patients, professionals, facilities, or treatment outcomes. The guide is informational; it does not diagnose conditions or assess emergencies. There are no purchases, real appointments, form submissions, or scheduled emails or reminders. Administrative access is simulated and does not protect information: only invented data should be used.
+- No clinical care, diagnoses, purchases, or real appointments.
+- Fictional local data; administrative access without real authentication.
+- No user measurements or claimed business outcomes.
+- Local checks do not confirm the latest hosted changes.
 
-The local version uses Angular 22, with verified builds and tests. The screenshots show the local version reviewed on November 15, 2026: the landing page, guide results, appointment form, and a service card on mobile. This limited review does not verify the entire administration flow or confirm that the latest changes have been published to the linked demo.
-
-![Demo appointment calendar with example time slots and a form for fictional details.](capturas/veluna-agenda.webp)
-
-[Back to the project](../../README.md)
+The screenshots come from the local review on November 15, 2026, adapted to the portfolio format without recreating the interface. The clinic images are illustrative and do not depict real patients, professionals, or treatment outcomes.
