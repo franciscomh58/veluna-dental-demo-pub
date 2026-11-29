@@ -1,5 +1,17 @@
 # Recursos de Veluna Dental
 
+## Identidad de marca preparada e integrada — 2026-11-29
+
+La [guía de marca](docs/marca/README.md) documenta las seis variantes finales de `web/public/logos/veluna/`: principal, clara y monocromática del logo y del símbolo, cada una en SVG y PNG transparente. Los logos conservan viewBox 440×120 y se exportan a 1760×480; los símbolos, viewBox 120×120 y PNG 1024×1024.
+
+Proceden de los SVG originales A01/A02 existentes, con lettering en trazados. Principal, claro y símbolo principal conservan el original; las otras variantes sólo cambian ciruela por marfil o coral por ciruela. Sin fuentes, imágenes externas, nueva generación por IA ni licencia adicional. No se atribuye exclusividad o registro de marca.
+
+**Integrado en aplicación:** SVG principal en cabeceras; SVG claro en orientador y pie sobre ciruela; símbolo existente como fuente del favicon SVG/ICO y Apple Touch. **Preparado para otros usos:** seis PNG, versiones monocromáticas y símbolos claro/monocromático. Su inclusión no implica que la aplicación los cargue. Las dos hojas PNG de la guía son vistas previas rasterizadas con fondo, no los archivos transparentes de distribución.
+
+Favicon ICO regenerado a 16/24/32/48/64 px y Apple Touch 180×180 sobre marfil. Transparencia y geometría verificadas, recursos copiados al build y vista local 390/1366 comprobada sin desbordamientos. Once pruebas y compilación de cuatro rutas correctas. Sin push ni despliegue.
+
+
+
 Registro de los recursos incluidos en esta base pública. Las fotografías fueron generadas con la herramienta ImageGen de OpenAI para una demo ficticia, sin referencias externas. No representan pacientes, profesionales, instalaciones ni resultados reales. Los PNG maestros y los materiales de generación no se incluyen.
 
 ## Fotografías ilustrativas
@@ -33,16 +45,18 @@ Los SHA-256 identifican los archivos de esta entrega. Se incluyen recursos usado
 
 | Archivo | SHA-256 |
 |---|---|
-| [docs/portafolio/capturas/veluna-portada.webp](docs/portafolio/capturas/veluna-portada.webp) | 67284fe16478a65fcdff9c2e89ca39f35eed691f64afac122dca7542c573850c |
+| [docs/marca/simbolo-tamanos.png](docs/marca/simbolo-tamanos.png) | 8f0490620c6453f6d01f07fb9bcf38caac5ef9f4db27471b812ebc88db6aa347 |
+| [docs/marca/variantes.png](docs/marca/variantes.png) | fc67afcb8202e35c77a789794f80b4bb81f9b0196c61851479fed85bf91accfe |
 | [docs/portafolio/capturas/veluna-orientador.webp](docs/portafolio/capturas/veluna-orientador.webp) | 926c7ce16672c0d1baedf410d8bdb5372d609bc34d45ebbaf6e5dba84604e8ca |
+| [docs/portafolio/capturas/veluna-portada.webp](docs/portafolio/capturas/veluna-portada.webp) | 67284fe16478a65fcdff9c2e89ca39f35eed691f64afac122dca7542c573850c |
 | [docs/portafolio/capturas/veluna-servicio-movil.webp](docs/portafolio/capturas/veluna-servicio-movil.webp) | 3b00b5207d79d2c608f6b19da9a9741f8a42b1da06d328005d71f5b586c2553b |
-| [web/public/apple-touch-icon.png](web/public/apple-touch-icon.png) | d1bfe3e2fde5214451c12a993fd849642bb85fc1b4d14731549f081ad7630273 |
+| [web/public/apple-touch-icon.png](web/public/apple-touch-icon.png) | 52737455c2bd6722310750cf5fba37777a45e9a58fa6eecc54d8ac9afebd13c9 |
 | [web/public/brand/arc.svg](web/public/brand/arc.svg) | 3646559152b2af34ba2e7aae4fa1db6273394ef7e66abced2f042e63c6e345ce |
 | [web/public/brand/veluna-symbol.svg](web/public/brand/veluna-symbol.svg) | 6d8412f79841d862f5854e26538153223c468fc46c1bef792931d1c0fb9fa4b4 |
 | [web/public/brand/veluna-wordmark-dark.svg](web/public/brand/veluna-wordmark-dark.svg) | 6b42a92c7a70f96bf0c7eb90fc3f43348a923d1217201a4de14d532b5a45fe6a |
 | [web/public/brand/veluna-wordmark-light.svg](web/public/brand/veluna-wordmark-light.svg) | 2c470bd679c6ebc70fd0ad7b5529b3faa9d16c5abf50b0eff0fbf33d039da421 |
-| [web/public/favicon.ico](web/public/favicon.ico) | c9ac51dcef7c649d54a5465b5abb48a486a93efafcdc42975825aca81ffe00b3 |
-| [web/public/favicon.svg](web/public/favicon.svg) | 3bb7c542f5b38b3133bcaff3bf863d778c94c15c3ffe0fb81b6b3d28dc989b9b |
+| [web/public/favicon.ico](web/public/favicon.ico) | 7b2038b57cd966a59b295131342932b96abae5052ef1e030d2e3efa549e6ea50 |
+| [web/public/favicon.svg](web/public/favicon.svg) | 41f067c5fdaf4d10c59f73d576b44026d63d43a6ded539515664fb02033a5340 |
 | [web/public/fonts/dm-sans-latin-variable.woff2](web/public/fonts/dm-sans-latin-variable.woff2) | ca72d2bcea8f4daa783dbdfa2d9b46068c3ce38168e05918fb867aa453b4f890 |
 | [web/public/fonts/dm-serif-display-latin-regular.woff2](web/public/fonts/dm-serif-display-latin-regular.woff2) | fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a |
 | [web/public/icons/aesthetics.svg](web/public/icons/aesthetics.svg) | 3e363d2b95b06aa0cf6c66fcd4484e79946755dca25313481a710fab7824edcf |
@@ -89,6 +103,18 @@ Los SHA-256 identifican los archivos de esta entrega. Se incluyen recursos usado
 | [web/public/images/stock/sonrisas-con-personalidad-960.webp](web/public/images/stock/sonrisas-con-personalidad-960.webp) | b317d60f8c2e2a511d2586b2078bc51e5507dd6eb01560a35882ffb4f8c1f500 |
 | [web/public/licenses/dm-sans-OFL.txt](web/public/licenses/dm-sans-OFL.txt) | 2af94f4fb533be8fa23282eb33e08ca311ddf47c2f32777e2040b282deeec65c |
 | [web/public/licenses/dm-serif-display-OFL.txt](web/public/licenses/dm-serif-display-OFL.txt) | aa49c876a28d8c0b0a3027d6c25b9c607eee8c0fb96165011d42a6ace1408fe1 |
+| [web/public/logos/veluna/veluna-claro.png](web/public/logos/veluna/veluna-claro.png) | d87afc356ea23f28b150c04d9a63cd33945ca64c47b6037bc95c7c11dfecf9ff |
+| [web/public/logos/veluna/veluna-claro.svg](web/public/logos/veluna/veluna-claro.svg) | 28e872f2a55925f27ed0887f3e935e449c8f1beb837c929f7622439bd02cf0f7 |
+| [web/public/logos/veluna/veluna-monocromo.png](web/public/logos/veluna/veluna-monocromo.png) | 534b62411959b5e84ce5843cd834473853b483738ed4ee362be254ee87d5d7fa |
+| [web/public/logos/veluna/veluna-monocromo.svg](web/public/logos/veluna/veluna-monocromo.svg) | cd911009518b7ed7d4725d34392016d0e8797a1ae2d97bb19943080b63cfcb31 |
+| [web/public/logos/veluna/veluna-principal.png](web/public/logos/veluna/veluna-principal.png) | 5eac3843ec7e2cbf048fc1115b66688c70add26491058d2eee66c0e1ab19c153 |
+| [web/public/logos/veluna/veluna-principal.svg](web/public/logos/veluna/veluna-principal.svg) | 6b42a92c7a70f96bf0c7eb90fc3f43348a923d1217201a4de14d532b5a45fe6a |
+| [web/public/logos/veluna/veluna-simbolo-claro.png](web/public/logos/veluna/veluna-simbolo-claro.png) | 51307c575aa846237276cfb54838e9d567c86c1bd29576e92f961e5d59e45fc1 |
+| [web/public/logos/veluna/veluna-simbolo-claro.svg](web/public/logos/veluna/veluna-simbolo-claro.svg) | a7accb61ffdaeb4a8a35a4a64841fac2463e2a24bb253db7175119abe9845919 |
+| [web/public/logos/veluna/veluna-simbolo-monocromo.png](web/public/logos/veluna/veluna-simbolo-monocromo.png) | f654984d970f98a687880b3b4247f1a2367e77c316cefe730f1db877fe6a73f0 |
+| [web/public/logos/veluna/veluna-simbolo-monocromo.svg](web/public/logos/veluna/veluna-simbolo-monocromo.svg) | 06ae3c0b7ec5c8cada7611d59b9dd5269b733165725c8ebe2d131ffaca34b860 |
+| [web/public/logos/veluna/veluna-simbolo-principal.png](web/public/logos/veluna/veluna-simbolo-principal.png) | de650fa90329bbe6a41bfb7dc2d00ca21720e69e227bd58b61e34d1926e603df |
+| [web/public/logos/veluna/veluna-simbolo-principal.svg](web/public/logos/veluna/veluna-simbolo-principal.svg) | 6d8412f79841d862f5854e26538153223c468fc46c1bef792931d1c0fb9fa4b4 |
 | [web/public/og/veluna-dental-demo.jpg](web/public/og/veluna-dental-demo.jpg) | ba9e50e729a67b9792b9c138fd1e2c4dbbe587195396512228993674e52bef56 |
 
 No se declara una licencia general de código ni una licencia pública adicional para los recursos originales. Las licencias tipográficas conservan sus propios términos.

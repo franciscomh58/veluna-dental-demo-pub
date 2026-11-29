@@ -1,5 +1,7 @@
 # Veluna Dental · demo de consultorio dental
 
+[Guía y recursos de marca](docs/marca/README.md)
+
 Proyecto ficticio de portafolio con diez servicios dentales, un orientador informativo y una agenda de demostración. La experiencia conecta la exploración de opciones con la preparación de una consulta, sin diagnósticos ni citas reales.
 
 ## Demo y presentación del proyecto
