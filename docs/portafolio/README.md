@@ -11,6 +11,8 @@ Las imágenes se adaptaron de capturas reales de la revisión local del 15 de no
 
 El 2026-12-01 la ficha móvil se reemplazó por una captura vertical sin lienzo: 390 × 844 a densidad 2 (780 × 1688), tomada del demo público con la tarjeta «Valoración dental» bajo la cabecera. El portafolio la muestra dentro de un teléfono en el libro y en la portada móvil.
 
+El 2026-12-01 también se tomaron de nuevo la portada y el orientador, sin lienzo ni barra de desplazamiento: ventana de 1600 × 1000 a densidad 1 en el demo público, con las fuentes cargadas. El orientador muestra el resultado de «Explorar un cambio en el color de mis dientes». El portafolio pone el marco de navegador.
+
 [Ver demo](https://demo-veluna.fmejiadev.com/) · [Ver repositorio público](https://github.com/franciscomh58/veluna-dental-demo-pub)
 
 La procedencia se describe en [ASSET-LICENSES.md](../../ASSET-LICENSES.md). Este paquete no añade una licencia a los recursos. Francisco incorporará los datos de ficha.json y ejecutará la sincronización desde su portafolio.
