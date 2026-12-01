@@ -41,7 +41,7 @@ Las solicitudes se comparten entre pestañas del mismo origen, pero no entre dis
 
 Prioricé etiquetas claras, foco visible y cambios de foco entre pasos. El diseño se adapta a móvil y respeta la preferencia de movimiento reducido.
 
-![Ficha móvil con pregunta y acceso al borrador](capturas/veluna-servicio-movil.webp)
+![Ficha móvil con pregunta y acceso al borrador](capturas/veluna-servicio-movil.webp "phone")
 
 Las revisiones locales comprobaron recorridos de teclado y vistas móviles y de escritorio. El carrusel se controla manualmente y permite recorrer sus escenas con teclado incluso sin JavaScript.
 

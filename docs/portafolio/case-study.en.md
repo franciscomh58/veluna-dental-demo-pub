@@ -41,7 +41,7 @@ Requests are shared across tabs on the same origin, but not across devices. Simu
 
 I prioritized clear labels, visible focus, and focus changes between steps. The layout adapts to mobile screens and respects reduced motion preferences.
 
-![Mobile service card with question and draft access](capturas/veluna-servicio-movil.webp)
+![Mobile service card with question and draft access](capturas/veluna-servicio-movil.webp "phone")
 
 Local reviews checked keyboard journeys and mobile and desktop layouts. The carousel is controlled manually, and its scenes remain accessible through keyboard navigation even without JavaScript.
 
